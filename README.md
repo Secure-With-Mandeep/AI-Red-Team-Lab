@@ -25,8 +25,8 @@ prompt injection testing while generating security reports.
 
 ### Prompt Injection Scanner
 
-![Scanner](screenshots/scanner.png)
+![Scanner](Screenshots/scanner.png)
 
 ### Chatbot Testing Environment
 
-![Chatbot](screenshots/chatbot.png)
+![Chatbot](Screenshots/chatbot.png)
